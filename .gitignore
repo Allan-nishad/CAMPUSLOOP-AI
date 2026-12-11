@@ -1,0 +1,14 @@
+# Dependencies & build outputs
+node_modules/
+frontend/dist/
+frontend/images_backup/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Deployment archives
+*.zip
+
+# Local environment files
+.env
+frontend/.env
