@@ -24,6 +24,9 @@ A campus-exclusive marketplace where students buy, sell, rent (**LoopRent**), an
 
 ## 📸 Screenshots
 
+### Marketplace Homescreen
+![CAMPUSLOOP Marketplace Homescreen](docs/screenshots/home-marketplace.png)
+
 ### Motion-Graphics Intro Screen
 ![CAMPUSLOOP Intro Screen](docs/screenshots/intro-screen.png)
 
